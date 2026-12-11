@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta content="IE=edge" http-equiv="X-UA-Compatible"/>
+        <meta content="text/html; charset=UTF-8" http-equiv="content-type"/>
+        <meta content="width=device-width, initial-scale=1" name="viewport"/>
+
+        
+        
+        
+
+        
+        
+        
+
+        
+
+        
+        
+        
+
+        
+        
+        
+
+        
+        
+        
+
+        <title>I Have No Battery and I Must Render</title>
+        
+        <meta name="title" content="I Have No Battery and I Must Render">
+        
+        <meta name="description" content="Would I keep Backend and IUIPages? Follow one task checkbox to the database.">
+        <meta name="generator" content="Zola v0.16.1">
+
+        <meta property="og:type" content="website">
+        <meta property="og:url" content="https://jalsol.github.io/blog/i-vibe-coded-paragraph/">
+        <meta property="og:site_name" content="">
+        <meta property="og:title" content="I Have No Battery and I Must Render">
+        <meta property="og:description" content="Would I keep Backend and IUIPages? Follow one task checkbox to the database.">
+        <meta property="og:image" content="https://jalsol.github.io/images/hanabi_pfp.jpg">
+
+        
+        
+        
+        <link rel="canonical" href="https://jalsol.github.io/blog/i-vibe-coded-paragraph/">
+        <link rel="shortcut icon" type="image/x-icon" href="https://jalsol.github.io/images/hanabi_pfp.jpg">
+        <script type="application/ld+json">
+            {
+                "description":"Would I keep Backend and IUIPages? Follow one task checkbox to the database.",
+                "url":"https://jalsol.github.io/blog/i-vibe-coded-paragraph/",
+                "@type":"WebSite",
+                "headline":"I Have No Battery and I Must Render",
+                "name":"I Have No Battery and I Must Render",
+                
+                "@context":"https://schema.org"
+            }
+        </script>
+        
+        
+        
+        <link rel="alternate" type="application/atom+xml" title="RSS" href="https://jalsol.github.io/atom.xml">
+        
+        
+        
+        <link rel="stylesheet" href="https://jalsol.github.io/style.css"/>
+        
+    </head>
+    <body theme="auto">
+        <div class="w">
+            <header>
+                
+                <nav>
+                    
+                    <a href="/" >~home</a>
+                    
+                    <a href="/blog" >*blogs</a>
+                    
+                    <a href="/tags" >#tags</a>
+                    
+                </nav>
+                
+                
+<p class="post-meta"><time datetime="2026-12-11">2026-12-11</time></p>
+<h1>I Have No Battery and I Must Render</h1>
+
+            </header>
+            <main class="page-content" aria-label="Content">
+                
+
+
+Table of contents
+<ul>
+
+    <li>
+        <a href="https://jalsol.github.io/blog/i-vibe-coded-paragraph/#why">Why?</a>
+        
+    </li>
+
+    <li>
+        <a href="https://jalsol.github.io/blog/i-vibe-coded-paragraph/#what-metr-didn-t-measure">What METR didn’t measure</a>
+        
+    </li>
+
+    <li>
+        <a href="https://jalsol.github.io/blog/i-vibe-coded-paragraph/#how-backend-got-so-big">How Backend got so big</a>
+        
+    </li>
+
+    <li>
+        <a href="https://jalsol.github.io/blog/i-vibe-coded-paragraph/#iuipages-can-change-a-task-before-the-store-sees-it">IUIPages can change a task before the store sees it</a>
+        
+    </li>
+
+    <li>
+        <a href="https://jalsol.github.io/blog/i-vibe-coded-paragraph/#would-i-keep-either-class">Would I keep either class?</a>
+        
+    </li>
+
+    <li>
+        <a href="https://jalsol.github.io/blog/i-vibe-coded-paragraph/#the-uuid-isn-t-a-uuid">The UUID isn’t a UUID</a>
+        
+    </li>
+
+    <li>
+        <a href="https://jalsol.github.io/blog/i-vibe-coded-paragraph/#database-design-minus-the-relationships">Database design, minus the relationships</a>
+        
+    </li>
+
+    <li>
+        <a href="https://jalsol.github.io/blog/i-vibe-coded-paragraph/#the-happy-path-is-the-only-path">The happy path is the only path</a>
+        
+    </li>
+
+    <li>
+        <a href="https://jalsol.github.io/blog/i-vibe-coded-paragraph/#copy-first-organize-never">Copy first, organize never</a>
+        
+    </li>
+
+    <li>
+        <a href="https://jalsol.github.io/blog/i-vibe-coded-paragraph/#the-graph-needed-a-canvas">The graph needed a canvas</a>
+        
+    </li>
+
+    <li>
+        <a href="https://jalsol.github.io/blog/i-vibe-coded-paragraph/#marking-a-task-done-should-change-one-column">Marking a task done should change one column</a>
+        
+    </li>
+
+    <li>
+        <a href="https://jalsol.github.io/blog/i-vibe-coded-paragraph/#the-blog-is-the-confession">The blog is the confession</a>
+        
+    </li>
+
+    <li>
+        <a href="https://jalsol.github.io/blog/i-vibe-coded-paragraph/#how-ai-helped-me-build-it">How AI helped me build it</a>
+        
+    </li>
+
+    <li>
+        <a href="https://jalsol.github.io/blog/i-vibe-coded-paragraph/#the-design-makes-testing-hard">The design makes testing hard</a>
+        
+    </li>
+
+    <li>
+        <a href="https://jalsol.github.io/blog/i-vibe-coded-paragraph/#how-ai-helped-me-test-it">How AI helped me test it</a>
+        
+    </li>
+
+    <li>
+        <a href="https://jalsol.github.io/blog/i-vibe-coded-paragraph/#harder-better-faster-stronger">Harder, Better, Faster, Stronger</a>
+        
+    </li>
+
+    <li>
+        <a href="https://jalsol.github.io/blog/i-vibe-coded-paragraph/#it-was-fun">It was fun</a>
+        
+    </li>
+
+    <li>
+        <a href="https://jalsol.github.io/blog/i-vibe-coded-paragraph/#outro">Outro</a>
+        
+    </li>
+
+    <li>
+        <a href="https://jalsol.github.io/blog/i-vibe-coded-paragraph/#the-human-touches">The human touches</a>
+        
+    </li>
+
+</ul>
+
+
+<h2 id="why">Why?</h2>
+<p>Yang built Paragraph. A local notes app. “Fully human written, baby!” He made a plan. He wrote a post. He wrote the code by hand. One class got 32 methods. Old rows can wipe out new edits. SQLite came from 2011.</p>
+<p>He calls it AI slop. I found human slop. The badge can’t fix the code.</p>
+<p>I made an OpenSpec plan. I gave it to an AI. It wrote the OCaml app. It wrote the tests. It ran them. It even wrote this post. What does the next fix cost? That’s what I care about. And yes, I had more fun. <a rel="noopener external" target="_blank" href="https://www.yangtuananh.dev/posts/im_releasing_paragraph">Yang’s first post</a> · <a rel="noopener external" target="_blank" href="https://github.com/jalsol/aigen-paragraph/tree/ea722ef/openspec/changes/rewrite-paragraph-in-ocaml">My plan</a></p>
+<p>His release post opens with a study. Fine, here’s mine.</p>
+<blockquote>
+<p>Ellis and Ward (2025) asked 48 developers to do six tasks each in a stack they hadn’t used before, three with AI and three without. The median time was 52 minutes with AI and 58 without. On a clean checkout, 118 of 144 submissions built with AI, compared with 99 of 144 without it. <a rel="noopener external" target="_blank" href="https://www.youtube.com/watch?v=dQw4w9WgXcQ">Ellis, M., &amp; Ward, T. (2025). <em>Learning unfamiliar software tools with AI assistance</em>. Centre for Software Practice.</a></p>
+</blockquote>
+<p>Sorry, I made up the study. The AI can invent a citation. The human can invent engineering.</p>
+<h2 id="what-metr-didn-t-measure">What METR didn’t measure</h2>
+<p>The anti-AI crowd keeps waving METR’s 19% slowdown around. Read the date. Early 2025. Sixteen devs. Repos they knew well. Mostly Claude 3.5 and 3.7. By November 2026, METR saw much better results on coding tests. Want to talk about today’s tools? Test today’s tools. <a rel="noopener external" target="_blank" href="https://arxiv.org/html/2507.09089v2#S4.SS1">Original study</a> · <a rel="noopener external" target="_blank" href="https://metr.org/blog/2026-11-20-q4-2026-capability-update/">METR’s November update</a></p>
+<p>Can AI help you learn a new stack? That’s Yang’s question. Give the devs a new bug a week later. Can they fix it on their own? METR never ran that test. The follow-up had its own hole. Some devs left out jobs where they thought AI would help. METR called the estimate shaky. Yang takes the 4%. Turns it into five minutes. Asks if you can afford the tokens. <a rel="noopener external" target="_blank" href="https://metr.org/blog/2026-02-24-uplift-update/">METR follow-up</a> · <a rel="noopener external" target="_blank" href="https://www.yangtuananh.dev/posts/alpha_release_of_paragraph">Yang’s release post</a></p>
+<p>I’ll take the help. I got a working app fast. I checked what mattered. What does one checkbox write to disk? Still had time to touch grass.</p>
+<h2 id="how-backend-got-so-big">How Backend got so big</h2>
+<p>Open <code>backend.h</code>. SQLite. Cached rows. ID maps. Load flags. Then the theme. The open item. The graph layout. Give each screen a <code>Backend*</code>. Now it can reach all of that. Go on. Change one thing. <a rel="noopener external" target="_blank" href="https://github.com/YangTuanAnh/paragraph_cpp/blob/c1a5189/include/core/backend.h#L22">Backend header</a> · <a rel="noopener external" target="_blank" href="https://github.com/YangTuanAnh/paragraph_cpp/blob/c1a5189/src/main.cpp#L33">App setup and theme</a></p>
+<p>Read, update, find, add, delete, rebuild, get, open. Eight jobs. Four kinds of row. Thirty-two public methods. We haven’t even got to the theme. The <code>Backend</code> is a junk drawer. A screen finds a row. Edits it. Sets <code>updated</code>. Later it calls <code>update_tasks()</code>. Tell, don’t ask. Let the owner of the row make the change. <a rel="noopener external" target="_blank" href="https://github.com/YangTuanAnh/paragraph_cpp/blob/c1a5189/include/core/backend.h#L22">Backend interface</a> · <a rel="noopener external" target="_blank" href="https://martinfowler.com/bliki/TellDontAsk.html">Tell, Don’t Ask</a> · <a rel="noopener external" target="_blank" href="https://github.com/YangTuanAnh/paragraph_cpp/blob/c1a5189/src/gui/page_tasks.cpp#L170">Task list write</a></p>
+<p>The read loops already disagree. Tasks hit an error. They call it the end of the list. Projects can keep trying. In mine, one loop. Each table says how to read its fields. The loop handles errors. <a rel="noopener external" target="_blank" href="https://github.com/YangTuanAnh/paragraph_cpp/blob/c1a5189/src/core/backend_tasks.cpp#L128">Task read</a> · <a rel="noopener external" target="_blank" href="https://github.com/YangTuanAnh/paragraph_cpp/blob/c1a5189/src/core/backend_projects.cpp#L117">Project read</a> · <a rel="noopener external" target="_blank" href="https://github.com/jalsol/aigen-paragraph/blob/ea722ef/lib/store.ml#L12">OCaml query</a></p>
+<p>A Python/Django dev walks into C++. Out comes a <code>Backend</code> with 32 methods. The checkbox can wipe out your new title. Fully human, baby. <a rel="noopener external" target="_blank" href="https://www.yangtuananh.dev/YangTuanAnh_English_CV_Academic.pdf">Yang’s CV, p. 4</a> · <a rel="noopener external" target="_blank" href="https://github.com/YangTuanAnh/paragraph_cpp/blob/c1a5189/src/core/backend_tasks.cpp#L26">Task update</a></p>
+<h2 id="iuipages-can-change-a-task-before-the-store-sees-it">IUIPages can change a task before the store sees it</h2>
+<p>One class. Every screen. Eight page draws. Four detail draws. One shared <code>Backend*</code>. One page even has a name and no code. Any page can reach any method. Any row, too. Tell, don’t ask. The checkbox can say what changed. <a rel="noopener external" target="_blank" href="https://github.com/YangTuanAnh/paragraph_cpp/blob/c1a5189/include/gui/pages.h#L6">Pages header</a> · <a rel="noopener external" target="_blank" href="https://martinfowler.com/bliki/TellDontAsk.html">Tell, Don’t Ask</a></p>
+<p>Pick a project in the inspector. The page changes the row through a pointer. SQLite hasn’t seen it yet. The task list can change that same row. Then <code>update_tasks()</code> runs. It gets whatever the last screen left there. <a rel="noopener external" target="_blank" href="https://github.com/YangTuanAnh/paragraph_cpp/blob/c1a5189/src/gui/page_details/details_task.cpp#L24">Project picker</a> · <a rel="noopener external" target="_blank" href="https://github.com/YangTuanAnh/paragraph_cpp/blob/c1a5189/src/gui/page_tasks.cpp#L170">Task list write</a></p>
+<p>In mine, the form sends the edited row to <code>Store</code>. The write goes through. Then the app refreshes. <a rel="noopener external" target="_blank" href="https://github.com/jalsol/aigen-paragraph/blob/ea722ef/bin/paragraph.ml#L240">OCaml editor</a></p>
+<h2 id="would-i-keep-either-class">Would I keep either class?</h2>
+<p>Cut <code>Backend</code> down to a <code>Store</code>. Open SQLite. Read rows. Write rows. Close it. The window keeps the theme and the open item. The graph view keeps the node positions. <a rel="noopener external" target="_blank" href="https://github.com/jalsol/aigen-paragraph/blob/ea722ef/lib/store.mli">OCaml store interface</a></p>
+<p>Delete <code>IUIPages</code>. Use plain functions. Pass in the data to draw. Give them a way to send an edit. A checkbox has no business getting the whole backend. <a rel="noopener external" target="_blank" href="https://github.com/jalsol/aigen-paragraph/blob/ea722ef/bin/paragraph.ml#L125">OCaml view wiring</a></p>
+<h2 id="the-uuid-isn-t-a-uuid">The UUID isn’t a UUID</h2>
+<p>A v4 UUID. 128 bits. 122 at random. Four for the version. Two for the variant. The schema still has <code>uuid_generate_v4()</code> in a comment. Left over from Postgres. Yang’s code comes from Stack Overflow. “If you just want something random.” It picks 32 hex digits at random. Adds four dashes. Only one in 64 gets the v4 bits right. <a rel="noopener external" target="_blank" href="https://github.com/YangTuanAnh/paragraph_cpp/blob/c1a5189/data/migrations/001_db_init.sql#L2">Postgres leftovers</a> · <a rel="noopener external" target="_blank" href="https://github.com/YangTuanAnh/paragraph_cpp/blob/c1a5189/data/migrations/001_db_init.sql#L45">Schema</a> · <a rel="noopener external" target="_blank" href="https://stackoverflow.com/a/58467162">Answer</a> · <a rel="noopener external" target="_blank" href="https://github.com/YangTuanAnh/paragraph_cpp/blob/c1a5189/src/core/utils.cpp#L4">Generator</a> · <a rel="noopener external" target="_blank" href="https://www.rfc-editor.org/rfc/rfc9562.html#section-6.13">RFC 9562</a></p>
+<p>Two machines can make IDs offline. With 122 random bits, they’ll almost never pick the same ID. Yang starts one <code>mt19937</code> with a 32-bit seed. Same seed on two installs? Same IDs. Same order. <a rel="noopener external" target="_blank" href="https://github.com/YangTuanAnh/paragraph_cpp/blob/c1a5189/src/core/utils.cpp#L4">Generator</a></p>
+<p>For offline sync, use an unsigned 128-bit value in the app. A 16-byte <code>BLOB</code> in SQLite. Its <code>INTEGER</code> stops at 64 bits. Keep the 36-character form for logs and exports. The alpha has one local database. Let SQLite hand out an <code>INTEGER PRIMARY KEY</code>. In mine, <code>type id = int64</code>. Numbers for <code>id</code> and <code>project_id</code>. Stop hashing strings. Delete <code>get_uuid</code>. <a rel="noopener external" target="_blank" href="https://www.rfc-editor.org/rfc/rfc9562.html#section-6.13">RFC 9562 §6.13</a> · <a rel="noopener external" target="_blank" href="https://www.sqlite.org/lang_createtable.html#rowid">SQLite row IDs</a> · <a rel="noopener external" target="_blank" href="https://github.com/YangTuanAnh/paragraph_cpp/blob/c1a5189/include/core/task.h#L16">Task struct</a> · <a rel="noopener external" target="_blank" href="https://github.com/YangTuanAnh/paragraph_cpp/blob/c1a5189/include/core/backend.h#L32">ID maps</a> · <a rel="noopener external" target="_blank" href="https://github.com/jalsol/aigen-paragraph/blob/ea722ef/lib/store.ml#L53">OCaml schema</a> · <a rel="noopener external" target="_blank" href="https://github.com/jalsol/aigen-paragraph/blob/ea722ef/lib/workspace.ml#L5">OCaml id</a></p>
+<h2 id="database-design-minus-the-relationships">Database design, minus the relationships</h2>
+<p>Yang thanks Lê Thị Nhàn for database design. Takes a shot at the rest of us. I took CS486 too. We got old videos from the pandemic. I asked questions in class. The book got me further.</p>
+<p>Here’s a question. A task points to a project. The project is gone. What stops that? No <code>REFERENCES</code> clause on <code>project_id</code>. It defaults to an empty string. In mine, <code>NULL</code> means no project. Got a project ID? The foreign key checks that it exists. <a rel="noopener external" target="_blank" href="https://www.yangtuananh.dev/posts/alpha_release_of_paragraph">Yang’s data model</a> · <a rel="noopener external" target="_blank" href="https://jalsol.github.io/blog/apcs-prof-review/#cs486-introduction-to-database-systems">My CS486 review</a> · <a rel="noopener external" target="_blank" href="https://github.com/YangTuanAnh/paragraph_cpp/blob/c1a5189/data/migrations/001_db_init.sql#L45">C++ schema</a> · <a rel="noopener external" target="_blank" href="https://github.com/jalsol/aigen-paragraph/blob/ea722ef/lib/store.ml#L53">OCaml schema and foreign keys</a></p>
+<h2 id="the-happy-path-is-the-only-path">The happy path is the only path</h2>
+<p><code>init_db</code> calls <code>sqlite3_open</code>. Skips the result. Calls <code>get_sql</code>. Runs what comes back. No schema file? <code>get_sql</code> returns <code>""</code>. <code>sqlite3_exec("")</code> says OK. No tables in a new database. No error on screen. Bad path? One line on stderr. The app starts anyway. <a rel="noopener external" target="_blank" href="https://github.com/YangTuanAnh/paragraph_cpp/blob/c1a5189/src/core/backend.cpp#L17">Init</a> · <a rel="noopener external" target="_blank" href="https://github.com/YangTuanAnh/paragraph_cpp/blob/c1a5189/src/core/backend.cpp#L7">Schema load</a></p>
+<p><code>sqlite3_step</code> gives <code>get_tasks</code> a row. It keeps reading. Anything else? Stop the loop. Set <code>queried_tasks = true</code>. Keep the short list in the cache. Empty list? Failed read? Same screen. <a rel="noopener external" target="_blank" href="https://github.com/YangTuanAnh/paragraph_cpp/blob/c1a5189/src/core/backend_tasks.cpp#L128">Read loop</a></p>
+<p>A write returns a <code>bool</code>. The pages ignore it. <code>update_tasks()</code> in three pages. <code>add_task()</code> on the button. <code>delete_tasks()</code> after edits. SQLite can say no. The page can clear its dirty flag anyway. The tick stays. Come back later. The change is gone.</p>
+<p>One save. Two task edits. I made the second write fail. I opened the database again. The first edit was there. In mine, one save across rows. One transaction. The update checks that one row changed. On failure, roll back. Open the database again. The test checks what stuck. <a rel="noopener external" target="_blank" href="https://github.com/YangTuanAnh/paragraph_cpp/blob/c1a5189/src/gui/page_tasks.cpp#L170">Save calls</a> · <a rel="noopener external" target="_blank" href="https://github.com/YangTuanAnh/paragraph_cpp/blob/c1a5189/src/gui/page_tasks.cpp#L8">Add call</a> · <a rel="noopener external" target="_blank" href="https://github.com/YangTuanAnh/paragraph_cpp/blob/c1a5189/src/core/backend_tasks.cpp#L26">Update loop</a> · <a rel="noopener external" target="_blank" href="https://github.com/jalsol/aigen-paragraph/blob/ea722ef/lib/store.ml#L39">Transaction</a> · <a rel="noopener external" target="_blank" href="https://github.com/jalsol/aigen-paragraph/blob/ea722ef/test/store_test.ml#L207">Rollback test</a></p>
+<h2 id="copy-first-organize-never">Copy first, organize never</h2>
+<p>CMake already fetched raylib, ImGui, and rlImGui. The rest? Copy it in. ImNodes. <code>imgui_stdlib</code>. <code>imguidatechooser</code>. <code>imgui_markdown</code>. SQLite. ImNodes has CMake. <code>imgui_stdlib</code> comes with ImGui. For SQLite, <code>find_package</code>, <code>FetchContent</code>, or vcpkg. What shipped? SQLite <code>3.7.7.1</code>. June 28, 2011. Even the last newline is missing. The app misses fifteen years of fixes. <a rel="noopener external" target="_blank" href="https://github.com/YangTuanAnh/paragraph_cpp/blob/c1a5189/CMakeLists.txt#L53">CMake</a> · <a rel="noopener external" target="_blank" href="https://github.com/YangTuanAnh/paragraph_cpp/blob/c1a5189/CMakeLists.txt#L15">Fetch</a> · <a rel="noopener external" target="_blank" href="https://github.com/Nelarius/imnodes/blob/master/CMakeLists.txt">ImNodes</a> · <a rel="noopener external" target="_blank" href="https://github.com/ocornut/imgui/blob/v1.91.8-docking/misc/cpp/imgui_stdlib.cpp">ImGui stdlib</a> · <a rel="noopener external" target="_blank" href="https://github.com/YangTuanAnh/paragraph_cpp/blob/c1a5189/include/sqlite3.h#L110">SQLite</a></p>
+<p>One home per library. <code>third_party/&lt;library&gt;/</code>. Keep the license there. The version. Its own include path. In Paragraph? Headers in <code>include/</code>. Code in <code>src/lib/</code>. One big pile. No folder per library. No license per library. No version per library. Good luck with the next update. <code>.gitattributes</code> calls it <code>linguist-generated</code>. Out of GitHub’s language bar. Still in the app. <a rel="noopener external" target="_blank" href="https://github.com/YangTuanAnh/paragraph_cpp/blob/c1a5189/CMakeLists.txt#L53">CMake</a> · <a rel="noopener external" target="_blank" href="https://github.com/YangTuanAnh/paragraph_cpp/blob/c1a5189/include/IconsFontAwesome6.h#L1">Icons</a> · <a rel="noopener external" target="_blank" href="https://github.com/YangTuanAnh/paragraph_cpp/blob/c1a5189/src/main.cpp#L17">Main</a> · <a rel="noopener external" target="_blank" href="https://github.com/YangTuanAnh/paragraph_cpp/blob/c1a5189/src/gui/page_tasks.cpp#L85">Icon use</a></p>
+<p>1,415 lines of Font Awesome names. No <code>.ttf</code> to draw <code>ICON_FA_CHECK</code>. 1,175 lines to draw Markdown. Nothing uses them. The notes editor? Still a TODO. 3,808 lines of app code. 142,809 lines of copies. A few thank-yous in the README. A link to <code>LICENSE.md</code>. No <code>LICENSE.md</code>. Fully human written, minus the 142,809 lines. The libraries work. The glue has the bugs. <a rel="noopener external" target="_blank" href="https://github.com/YangTuanAnh/paragraph_cpp/blob/c1a5189/include/imgui_markdown.h#L1">Markdown</a> · <a rel="noopener external" target="_blank" href="https://github.com/YangTuanAnh/paragraph_cpp/blob/c1a5189/README.md#L12">TODO</a> · <a rel="noopener external" target="_blank" href="https://github.com/YangTuanAnh/paragraph_cpp/blob/c1a5189/README.md#L34">Authors</a> · <a rel="noopener external" target="_blank" href="https://github.com/YangTuanAnh/paragraph_cpp/blob/c1a5189/README.md#L43">License</a></p>
+<h2 id="the-graph-needed-a-canvas">The graph needed a canvas</h2>
+<p>A video led Yang to ImGui. A tutorial led him to raylib. Nice. He’d used raylib in class. For a game. Now open a task. Sit still. The app aims for 60 frames a second. Same text. Same buttons. Still drawing. Must be nice to live on the charger. <a rel="noopener external" target="_blank" href="https://www.yangtuananh.dev/posts/alpha_release_of_paragraph">Yang’s toolkit choice</a> · <a rel="noopener external" target="_blank" href="https://github.com/YangTuanAnh/paragraph_cpp/blob/c1a5189/src/main.cpp#L17">Main loop</a></p>
+<p>A desktop event loop can wait. Click. Type. Move the window. Then draw. Keep the widgets between draws. That’s retained mode. Get Unicode right. Let a screen reader find <strong>Done</strong>. Resize the window. Drag it to another screen. Keep the frames steady. Small stuff. Until someone uses the app. <a rel="noopener external" target="_blank" href="https://github.com/ocornut/imgui#the-pitch">Dear ImGui README</a></p>
+<p>Then there’s Qt. Event loop. Unicode. Screen readers. A render loop. Around since 1995. Maybe it needed a better tutorial. <a rel="noopener external" target="_blank" href="https://wiki.qt.io/Qt_History">Qt history</a> · <a rel="noopener external" target="_blank" href="https://doc.qt.io/qt-6/qguiapplication.html">Event loop</a> · <a rel="noopener external" target="_blank" href="https://doc.qt.io/qt-6/unicode.html">Unicode</a> · <a rel="noopener external" target="_blank" href="https://doc.qt.io/qt-6/accessible.html">Accessibility</a> · <a rel="noopener external" target="_blank" href="https://doc.qt.io/qt-6/qtquick-visualcanvas-scenegraph.html">Render loop</a></p>
+<p>I’d draw the graph myself. GTK gives me the forms. Cairo draws the graph in its own area. One view needed a canvas. The whole app got a game loop. <a rel="noopener external" target="_blank" href="https://docs.gtk.org/gtk3/class.DrawingArea.html">GTK drawing area</a> · <a rel="noopener external" target="_blank" href="https://github.com/jalsol/aigen-paragraph/blob/ea722ef/openspec/changes/rewrite-paragraph-in-ocaml/design.md#L13">OCaml design</a></p>
+<h2 id="marking-a-task-done-should-change-one-column">Marking a task done should change one column</h2>
+<p>Open a task. From a second connection, change its title. Change its urgency. Back in the old view, tick <strong>Done</strong>. Keep the new title. Keep the new urgency. Mark it done.</p>
+<p>Three screens have <strong>Done</strong>. Workspace. Task list. Inspector. All three mark the full row. <code>update_tasks()</code> writes the old fields back. Give <strong>Done</strong> its own write. Send the ID. Send the new value. Update the cache once SQLite says yes. Keep the full-row write for other edits. <a rel="noopener external" target="_blank" href="https://github.com/YangTuanAnh/paragraph_cpp/blob/c1a5189/src/gui/page_workspace.cpp#L19">Workspace</a> · <a rel="noopener external" target="_blank" href="https://github.com/YangTuanAnh/paragraph_cpp/blob/c1a5189/src/gui/page_tasks.cpp#L83">Task list</a> · <a rel="noopener external" target="_blank" href="https://github.com/YangTuanAnh/paragraph_cpp/blob/c1a5189/src/gui/page_details/details_task.cpp#L54">Inspector</a> · <a rel="noopener external" target="_blank" href="https://github.com/YangTuanAnh/paragraph_cpp/blob/c1a5189/src/core/backend_tasks.cpp#L26">SQL update</a></p>
+<p>In mine, the button sends an ID. <code>Store.complete_task</code> changes one column. Then the app reads the rows again. <a rel="noopener external" target="_blank" href="https://github.com/jalsol/aigen-paragraph/blob/ea722ef/lib/store.ml#L166">Completion write</a> · <a rel="noopener external" target="_blank" href="https://github.com/jalsol/aigen-paragraph/blob/ea722ef/bin/paragraph.ml#L336">Button and refresh</a></p>
+<h2 id="the-blog-is-the-confession">The blog is the confession</h2>
+<p><strong>CMake</strong></p>
+<p>Need a build file? Give AI the project. Run the build. Yang learned CMake by hand. He knew he’d regret how he brought in SQLite. CMake could get the library for him. He copied a 2011 file anyway. <a rel="noopener external" target="_blank" href="https://www.yangtuananh.dev/posts/alpha_release_of_paragraph">Yang’s blog</a></p>
+<p><strong>Smart pointers</strong></p>
+<p>Smart pointers. Who owns the <code>Backend</code>? Who owns the rows? The vector moves. Does your <code>Task*</code> still work? Yang has one static raw <code>Backend*</code>. Four maps of raw pointers into vectors. Pages borrow those pointers. Then they edit the rows. A smart pointer can show who owns what. A pointer you borrow still needs a rule for how long it’s safe to use. <a rel="noopener external" target="_blank" href="https://stackoverflow.com/questions/106508/what-is-a-smart-pointer-and-when-should-i-use-one">Smart pointer answer</a> · <a rel="noopener external" target="_blank" href="https://github.com/YangTuanAnh/paragraph_cpp/blob/c1a5189/include/core/backend.h#L22">Backend</a></p>
+<p><strong>The Use of Shell Commands</strong></p>
+<p>Click <strong>Open Data Folder</strong>. Windows gets <code>ShellExecuteA</code>. macOS and Linux get <code>std::system</code>. The path is in quotes. Shell injection is still possible. The call can freeze the window. Three paths. None checks the result. Qt can do it in one call. <code>QDesktopServices::openUrl(QUrl::fromLocalFile(...))</code>. Same call on all three systems. One return value to check. <a rel="noopener external" target="_blank" href="https://github.com/YangTuanAnh/paragraph_cpp/blob/c1a5189/src/gui/page_settings.cpp#L22">Settings code</a> · <a rel="noopener external" target="_blank" href="https://doc.qt.io/qt-6/qdesktopservices.html#openUrl">Qt docs</a></p>
+<h2 id="how-ai-helped-me-build-it">How AI helped me build it</h2>
+<p>I asked Astra to look past the tools I knew. What works with OCaml 5.4? GTK for forms. Cairo for the graph. A library for the app’s rules. That was the plan. Sol built it. <a rel="noopener external" target="_blank" href="https://github.com/jalsol/aigen-paragraph/blob/ea722ef/README.md#L7">Model credits</a> · <a rel="noopener external" target="_blank" href="https://github.com/jalsol/aigen-paragraph/blob/ea722ef/openspec/changes/rewrite-paragraph-in-ocaml/design.md#L13">OpenSpec design</a></p>
+<p>I asked for “better SWE practices.” Got a CI file. “I'm more focused on the implementation.” Sol dropped the file. Followed the writes. Found the old row that could wipe out new edits. One line from me. A fix and a test from Sol. The fix went in the store. <a rel="noopener external" target="_blank" href="https://github.com/jalsol/aigen-paragraph/commit/e4ce7b3">Completion patch</a></p>
+<blockquote>
+<p>Tất cả kết luận trên đều đặt giả thuyết rằng AI luôn đúng và không bao giờ hiểu sai ý người dùng.</p>
+</blockquote>
+<p>The AI got me wrong. I dropped the CI file. Sean Goedecke calls that being disagreeable. Give AI room to work. Throw out the answer if it misses the point. <strong>Done</strong> changes one field. Keep the new title. Keep the new urgency. Make the test prove it. <a rel="noopener external" target="_blank" href="https://www.yangtuananh.dev/posts/alpha_release_of_paragraph">Yang’s conclusion</a> · <a rel="noopener external" target="_blank" href="https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/">Sean Goedecke</a> · <a rel="noopener external" target="_blank" href="https://github.com/jalsol/aigen-paragraph/blob/ea722ef/test/store_test.ml#L235">Regression test</a></p>
+<h2 id="the-design-makes-testing-hard">The design makes testing hard</h2>
+<p>Give a rule some data. Check the answer. Draw nothing. Touch no database. In Paragraph, the rules sit inside the code that draws the screen. The same code can save or delete rows. Local <code>static</code> filters keep choices from earlier calls. Now the answer can depend on what ran before. All this to test one rule. <a rel="noopener external" target="_blank" href="https://github.com/YangTuanAnh/paragraph_cpp/blob/3de0563/src/gui/page_workspace.cpp#L60-L109">Screen rules</a> · <a rel="noopener external" target="_blank" href="https://github.com/YangTuanAnh/paragraph_cpp/blob/3de0563/src/gui/page_workspace.cpp#L204-L208">Database writes</a> · <a rel="noopener external" target="_blank" href="https://github.com/YangTuanAnh/paragraph_cpp/blob/3de0563/src/gui/page_tasks.cpp#L6-L49">Screen filters</a></p>
+<p>The missing tests are a symptom. Four table names. The rest are TODOs. The test build can’t link SQLite on its own. CTest finds zero tests. The release test skips every check and still prints “passed.” That pass is worthless. <a rel="noopener external" target="_blank" href="https://github.com/YangTuanAnh/paragraph_cpp/blob/3de0563/tests/main.cpp#L12-L30">C++ backend test</a> · <a rel="noopener external" target="_blank" href="https://github.com/YangTuanAnh/paragraph_cpp/blob/3de0563/tests/CMakeLists.txt#L1-L19">Test build</a> · <a rel="noopener external" target="_blank" href="https://github.com/YangTuanAnh/paragraph_cpp/blob/3de0563/.github/workflows/cmake-single-platform.yml#L11-L57">GitHub workflow</a></p>
+<h2 id="how-ai-helped-me-test-it">How AI helped me test it</h2>
+<p>Sol put <strong>Next Actions</strong> in one OCaml function. Done? Archived? Still in the inbox? Leave it out. The test gives it four tasks. Only task 3 comes back. I ran the check with no GTK or SQLite. <a rel="noopener external" target="_blank" href="https://github.com/jalsol/aigen-paragraph/blob/ea722ef/lib/workspace.ml#L116-L118">Next Actions rule</a> · <a rel="noopener external" target="_blank" href="https://github.com/jalsol/aigen-paragraph/blob/ea722ef/test/workspace_test.ml#L48-L77">Rule test</a></p>
+<p>The save test uses two database connections. Mark a task done. Check that its new title and urgency stay put. The desktop test clicks through GTK and opens the app again. Both start with fresh data. <a rel="noopener external" target="_blank" href="https://github.com/jalsol/aigen-paragraph/blob/ea722ef/test/store_test.ml#L235">Store test</a> · <a rel="noopener external" target="_blank" href="https://github.com/jalsol/aigen-paragraph/blob/ea722ef/test/e2e/desktop.py#L222">Desktop completion test</a> · <a rel="noopener external" target="_blank" href="https://github.com/jalsol/aigen-paragraph/blob/ea722ef/README.md#L54">Test commands</a></p>
+<h2 id="harder-better-faster-stronger">Harder, Better, Faster, Stronger</h2>
+<p><em>(anyone who gets the reference?)</em></p>
+<p>Yang asks if the time saved is worth the bill. My OCaml rewrite took 20 minutes. Astra made the plan. Sol wrote the code. Yang took a week to design it. A week to code it. I had his app to study. A list of features to borrow. On another run I used DeepSeek. Plan. Code. Review. 90 minutes. 20 million tokens. $0.42. I’d pay that again. <a rel="noopener external" target="_blank" href="https://www.yangtuananh.dev/posts/alpha_release_of_paragraph">Yang’s timeline</a> · <a rel="noopener external" target="_blank" href="https://github.com/jalsol/aigen-paragraph/blob/ea722ef/README.md#L7">Model credits</a></p>
+<p>Yang says AI users stop practicing. I read the changes. Followed a write into SQLite. Asked for a test that could catch a lost title. I’d count that as practice. <a rel="noopener external" target="_blank" href="https://github.com/jalsol/aigen-paragraph/blob/ea722ef/test/store_test.ml#L235">Store test</a></p>
+<h2 id="it-was-fun">It was fun</h2>
+<p>I’d bet I had more fun in those 20 minutes. The build. The database. The widgets. I gave those to AI. I picked what to build. Picked what to test. Read the code.</p>
+<p>A week of setup buys you a badge. Yang wrote it by hand. Look what he shipped. Thirty-two methods. SQLite from 2011. A cache with no clear owner. I wrote prompts. Read the changes. Ran the tests. Went out to get drunk. Call it slop if you like. I had a good time.</p>
+<h2 id="outro">Outro</h2>
+<p>I’d rather work on the AI version. Find the rule. Fix it once. Run the test. Call it “AI slop” if you like. What does the next fix cost?</p>
+<p>Yang put in the hours. The next person gets to follow the data. Store. Screens. Router. The AI version has a test for the old row bug. Yang’s version still has the bug. I call that human slop.</p>
+<p>The badge says fully human. The code says fully human too. That is the problem.</p>
+<p>And I had more fun.</p>
+<h2 id="the-human-touches">The human touches</h2>
+<p>Ok this part is completely human. Here are my sketches for the blog:</p>
+<pre class="giallo" style="color: #4C4F69; background-color: #EFF1F5;" ><code data-lang="plain"><span class="giallo-l"><span>- include/+src/ structure for application</span></span>
+<span class="giallo-l"><span>- third party libraries in include/</span></span>
+<span class="giallo-l"><span>- CMake? &quot;but with AI I consider it a solved problem&quot;</span></span>
+<span class="giallo-l"><span>- uuid is std::string? wtf is that uuid generation?</span></span>
+<span class="giallo-l"></span>
+<span class="giallo-l"><span>- refer to: https://martinfowler.com/bliki/TellDontAsk.html</span></span>
+<span class="giallo-l"><span>- 8 [read_stmt, update, find, add, delete, rebuild, get, open]</span></span>
+<span class="giallo-l"><span>- 4 [area, project, task, resourse]</span></span>
+<span class="giallo-l"><span>- 8x4 = 32 methods in one backend?</span></span>
+<span class="giallo-l"><span>- same problem with IUIPages</span></span>
+<span class="giallo-l"><span>- are Backend and IUIPages even necessary</span></span>
+<span class="giallo-l"></span>
+<span class="giallo-l"><span>- don&#39;t do migration? only init?</span></span>
+<span class="giallo-l"><span>- only happy path handled?</span></span>
+<span class="giallo-l"><span>- hardcoded themes?</span></span>
+<span class="giallo-l"><span>- why use std::system when can use OS syscall</span></span>
+<span class="giallo-l"><span>- could have replaced plenty of the switch cases with array mapping</span></span>
+<span class="giallo-l"></span>
+<span class="giallo-l"><span>- fake reference</span></span>
+<span class="giallo-l"><span>- use really rapid cadence (comma every 5 words)</span></span>
+<span class="giallo-l"><span>- B1 vocab</span></span></code></pre>
+
+            </main>
+            <footer>
+                
+<p class="taxonomies">
+
+
+<a href="/tags/english">#english</a>
+
+<a href="/tags/programming">#programming</a>
+
+<a href="/tags/software-engineering">#software engineering</a>
+
+<a href="/tags/ai">#ai</a>
+
+
+
+
+</p>
+
+                
+            </footer>
+        </div>
+    </body>
+</html>
+        
