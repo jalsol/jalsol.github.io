@@ -8,6 +8,14 @@ taxonomies:
     tags: ["english", "programming", "software engineering", "ai"]
 ---
 
+**UPDATE**: Yang got ✨ ***<span style="background: linear-gradient(90deg, #c32632, #a54700, #7b6200, #287640, #1764b0, #663bb3, #a02b78); background-clip: text; color: transparent">unbelievably butthurt</span>*** ✨ over this. He refused to leave his anti-AI echo chamber. He selectively hears what he wants to hear, even if [the research series he cited stopped fitting his narratives][metr-progress]. Below is a quote from him:
+
+> yes, ive heard about it. no, i dont care.
+
+Look. He hates AI the same way as arts people do. I'm into arts so I get that. However, programming is more craft than art. **I condemn the use of AI to forge arts, but not for crafts.**
+
+This blog is probably the only one from mine that's 99% written by AI (for entertainment, but still under my supervision). I don't intend to have AI writing for me in the foreseeable future.
+
 ## Why?
 
 Yang built Paragraph. A local notes app. “Fully human written, baby!” He made a plan. He wrote a post. He wrote the code by hand. One class got 32 methods. Old rows can wipe out new edits. SQLite came from 2011.
